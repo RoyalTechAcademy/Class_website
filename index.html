@@ -1,0 +1,229 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Diploma Class</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f3f6fb;
+      color: #263449;
+    }
+
+    header {
+      background: #173b70;
+      color: white;
+      text-align: center;
+      padding: 35px 15px;
+    }
+
+    nav {
+      background: #102b50;
+      padding: 15px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 30px 8%;
+    }
+
+    h2 {
+      color: #173b70;
+    }
+
+    .courses {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .course {
+      background: white;
+      padding: 22px;
+      border-radius: 10px;
+      flex: 1 1 200px;
+      box-shadow: 0 3px 12px #00000012;
+    }
+
+    .course h3 {
+      color: #1766b1;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background: #173b70;
+      color: white;
+    }
+
+    button {
+      background: #1766b1;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #102b50;
+    }
+
+    footer {
+      background: #102b50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    @media (max-width: 600px) {
+      nav a {
+        display: inline-block;
+        margin: 7px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Welcome to My Diploma Class</h1>
+    <p>Department of Computer Engineering</p>
+    <p>Learn | Create | Innovate</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#timetable">Timetable</a>
+    <a href="#announcements">Notices</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Our Class</h2>
+    <p>
+      Welcome to our diploma class website!
+      We are first-year diploma students learning
+      technology, programming and innovation.
+    </p>
+  </section>
+
+  <section id="courses">
+    <h2>Our Subjects</h2>
+
+    <div class="courses">
+
+      <div class="course">
+        <h3>Programming</h3>
+        <p>Learn the basics of programming and logic.</p>
+      </div>
+
+      <div class="course">
+        <h3>Web Technology</h3>
+        <p>Learn how to create websites using HTML and CSS.</p>
+      </div>
+
+      <div class="course">
+        <h3>Mathematics</h3>
+        <p>Understand mathematical concepts and applications.</p>
+      </div>
+
+      <div class="course">
+        <h3>Computer Fundamentals</h3>
+        <p>Explore computers and their applications.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="timetable">
+    <h2>Class Timetable</h2>
+
+    <table>
+      <tr>
+        <th>Day</th>
+        <th>Subject</th>
+        <th>Time</th>
+      </tr>
+
+      <tr>
+        <td>Monday</td>
+        <td>Programming</td>
+        <td>10 AM - 11 AM</td>
+      </tr>
+
+      <tr>
+        <td>Tuesday</td>
+        <td>Mathematics</td>
+        <td>11 AM - 12 PM</td>
+      </tr>
+
+      <tr>
+        <td>Wednesday</td>
+        <td>Web Technology</td>
+        <td>10 AM - 11 AM</td>
+      </tr>
+
+      <tr>
+        <td>Thursday</td>
+        <td>Computer Fundamentals</td>
+        <td>12 PM - 1 PM</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="announcements">
+    <h2>Latest Announcements</h2>
+    <p>📢 Welcome to the new academic year!</p>
+    <p>📢 Web development practical sessions start soon.</p>
+    <p>📢 Submit your mini project this month.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Our Class</h2>
+    <p>Email: diploma@example.com</p>
+    <button onclick="showMessage()">
+      Say Hello
+    </button>
+  </section>
+
+  <footer>
+    <p>© 2026 My Diploma Class Website</p>
+    <p>Created by First Year Diploma Students</p>
+  </footer>
+
+  <script>
+    function showMessage() {
+      alert("Hello! Welcome to our Diploma Class Website!");
+    }
+  </script>
+
+</body>
+</html>
